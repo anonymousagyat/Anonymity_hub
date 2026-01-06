@@ -1,0 +1,5 @@
+flask
+pyngrok
+psutil
+gunicorn
+google-generativeai
